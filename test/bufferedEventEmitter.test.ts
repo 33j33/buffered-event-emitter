@@ -716,3 +716,5 @@ describe("fn#control.flush()", function () {
     expect(calls).toStrictEqual([[1, 2, 3], [1, 2, 3], [1, 2], [1]]);
   });
 });
+
+export {};
