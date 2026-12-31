@@ -2,10 +2,8 @@
 module.exports = {
   preset: "ts-jest",
   testEnvironment: "node",
-  globals: {
-    "ts-jest": {
-      isolatedModules: true, // fix to speed up tests
-    },
+  transform: {
+    "^.+\\.tsx?$": ["ts-jest", {}],
   },
   moduleNameMapper: {
     "^@buffered-event-emitter$": "<rootDir>/src"

@@ -11,6 +11,7 @@
     "declaration": true,
     "declarationMap": true,
     "esModuleInterop": true,
+    "isolatedModules": true,
     "declarationDir": "./lib/types",
     "baseUrl": ".",
     "paths": {
